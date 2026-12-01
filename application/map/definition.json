@@ -30,7 +30,7 @@
   "support_geolocation": false,
   "support_map_rotation": true,
   "support_measurements_layer": false,
-  "support_plans": false,
+  "support_plans": true,
   "support_plans_offline": false,
   "support_remember_previous_extents": false,
   "topology_tolerance": -1,

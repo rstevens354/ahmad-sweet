@@ -3,36 +3,57 @@
     {
       "is_group": false,
       "is_map_service": false,
-      "is_theme": true,
-      "item_id": "904c94729bcb47d89050cced85aa675b",
-      "layers": [],
-      "title": "DDD",
-      "type": "sweettheme",
-      "url": ""
+      "is_theme": false,
+      "item_id": "2a0ab7a3561f45af986922ac861795c4",
+      "layers": [
+        {
+          "layer_id": "0",
+          "title": "Plans",
+          "url": "https://services1.arcgis.com/iKsbAcqgVYmhKSqt/arcgis/rest/services/richtestplans_WFL1/FeatureServer/0"
+        }
+      ],
+      "title": "richtestplans_WFL1",
+      "type": "featurelayer",
+      "url": "https://services1.arcgis.com/iKsbAcqgVYmhKSqt/arcgis/rest/services/richtestplans_WFL1/FeatureServer"
     },
     {
       "is_group": false,
       "is_map_service": false,
       "is_theme": false,
-      "item_id": "2d5d1ac726dd4f4dbdf1f2aa8960897c",
+      "item_id": "fb8c38f398844353b0ed650640e6ffb8",
       "layers": [
         {
           "layer_id": "0",
-          "title": "Borough",
-          "url": "https://services1.arcgis.com/iKsbAcqgVYmhKSqt/arcgis/rest/services/bbv_WFL1/FeatureServer/0"
+          "title": "Buildings",
+          "url": "https://services1.arcgis.com/iKsbAcqgVYmhKSqt/arcgis/rest/services/richtestplans_WFL2/FeatureServer/0"
         },
         {
           "layer_id": "1",
-          "title": "Wards",
-          "url": "https://services1.arcgis.com/iKsbAcqgVYmhKSqt/arcgis/rest/services/bbv_WFL1/FeatureServer/1"
+          "title": "Land Use",
+          "url": "https://services1.arcgis.com/iKsbAcqgVYmhKSqt/arcgis/rest/services/richtestplans_WFL2/FeatureServer/1"
+        },
+        {
+          "layer_id": "2",
+          "title": "Crops",
+          "url": "https://services1.arcgis.com/iKsbAcqgVYmhKSqt/arcgis/rest/services/richtestplans_WFL2/FeatureServer/2"
+        },
+        {
+          "layer_id": "3",
+          "title": "Ineligible Land",
+          "url": "https://services1.arcgis.com/iKsbAcqgVYmhKSqt/arcgis/rest/services/richtestplans_WFL2/FeatureServer/3"
+        },
+        {
+          "layer_id": "4",
+          "title": "Trees",
+          "url": "https://services1.arcgis.com/iKsbAcqgVYmhKSqt/arcgis/rest/services/richtestplans_WFL2/FeatureServer/4"
         }
       ],
-      "title": "bbv_WFL1",
+      "title": "richtestplans_WFL2",
       "type": "featurelayer",
-      "url": "https://services1.arcgis.com/iKsbAcqgVYmhKSqt/arcgis/rest/services/bbv_WFL1/FeatureServer"
+      "url": "https://services1.arcgis.com/iKsbAcqgVYmhKSqt/arcgis/rest/services/richtestplans_WFL2/FeatureServer"
     }
   ],
   "webmap": {
-    "item_id": "ae1591690b5f4d11a391586a769364e7"
+    "item_id": "be6af08242c548699046b0013e19a39c"
   }
 }
