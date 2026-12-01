@@ -1,0 +1,160 @@
+{
+  "applicationProperties": {
+    "viewing": {
+      "basemapGallery": {
+        "enabled": true
+      },
+      "measure": {
+        "enabled": true
+      },
+      "routing": {
+        "enabled": true
+      }
+    }
+  },
+  "authoringApp": "WebMapViewer",
+  "authoringAppVersion": "8.1",
+  "baseMap": {
+    "baseMapLayers": [
+      {
+        "id": "VectorTile_6451",
+        "layerType": "VectorTileLayer",
+        "opacity": 1,
+        "styleUrl": "https://cdn.arcgis.com/sharing/rest/content/items/7dc6cea0b1764a1f9af2e679f642f0f5/resources/styles/root.json",
+        "title": "World Topographic Map",
+        "type": "VectorTileLayer",
+        "visibility": true
+      }
+    ],
+    "title": "Topographic"
+  },
+  "operationalLayers": [
+    {
+      "id": "Electoral_Boundaries_4317",
+      "itemId": "2d5d1ac726dd4f4dbdf1f2aa8960897c",
+      "layerDefinition": {
+        "drawingInfo": {
+          "renderer": {
+            "symbol": {
+              "color": [
+                232,
+                184,
+                252,
+                0
+              ],
+              "outline": {
+                "color": [
+                  255,
+                  0,
+                  0,
+                  255
+                ],
+                "style": "esriSLSSolid",
+                "type": "esriSLS",
+                "width": 1.5
+              },
+              "style": "esriSFSSolid",
+              "type": "esriSFS"
+            },
+            "type": "simple"
+          },
+          "scaleSymbols": true
+        }
+      },
+      "layerType": "ArcGISFeatureLayer",
+      "opacity": 1,
+      "title": "Electoral Boundaries - Borough",
+      "url": "https://services1.arcgis.com/iKsbAcqgVYmhKSqt/arcgis/rest/services/bbv_WFL1/FeatureServer/0",
+      "visibility": true
+    },
+    {
+      "id": "Electoral_Boundaries_931",
+      "itemId": "2d5d1ac726dd4f4dbdf1f2aa8960897c",
+      "layerDefinition": {
+        "drawingInfo": {
+          "labelingInfo": [
+            {
+              "labelExpression": null,
+              "labelExpressionInfo": {
+                "expression": "replace($feature.NAME, \"Ward\", \"\")"
+              },
+              "labelPlacement": "esriServerPolygonPlacementAlwaysHorizontal",
+              "maxScale": 0,
+              "minScale": 0,
+              "name": "Class 1",
+              "symbol": {
+                "angle": 0,
+                "backgroundColor": null,
+                "borderLineColor": null,
+                "borderLineSize": null,
+                "color": [
+                  255,
+                  255,
+                  255,
+                  255
+                ],
+                "font": {
+                  "decoration": "none",
+                  "family": "Tahoma",
+                  "size": 10,
+                  "style": "normal",
+                  "weight": "normal"
+                },
+                "haloColor": null,
+                "haloSize": 0,
+                "horizontalAlignment": "left",
+                "kerning": true,
+                "rightToLeft": false,
+                "rotated": false,
+                "text": "",
+                "type": "esriTS",
+                "verticalAlignment": "bottom",
+                "xoffset": 0,
+                "yoffset": 0
+              },
+              "useCodedValues": true,
+              "where": null
+            }
+          ],
+          "renderer": {
+            "symbol": {
+              "color": [
+                0,
+                0,
+                0,
+                126
+              ],
+              "outline": {
+                "color": [
+                  5,
+                  187,
+                  230,
+                  255
+                ],
+                "style": "esriSLSDash",
+                "type": "esriSLS",
+                "width": 0.7
+              },
+              "style": "esriSFSSolid",
+              "type": "esriSFS"
+            },
+            "type": "simple"
+          },
+          "scaleSymbols": true
+        }
+      },
+      "layerType": "ArcGISFeatureLayer",
+      "opacity": 1,
+      "showLabels": true,
+      "title": "Electoral Boundaries - Wards",
+      "url": "https://services1.arcgis.com/iKsbAcqgVYmhKSqt/arcgis/rest/services/bbv_WFL1/FeatureServer/1",
+      "visibility": true
+    }
+  ],
+  "spatialReference": {
+    "latestWkid": 3857,
+    "wkid": 102100
+  },
+  "tables": [],
+  "version": "2.16"
+}

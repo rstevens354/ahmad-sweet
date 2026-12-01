@@ -1,0 +1,38 @@
+{
+  "sources": [
+    {
+      "is_group": false,
+      "is_map_service": false,
+      "is_theme": true,
+      "item_id": "904c94729bcb47d89050cced85aa675b",
+      "layers": [],
+      "title": "DDD",
+      "type": "sweettheme",
+      "url": ""
+    },
+    {
+      "is_group": false,
+      "is_map_service": false,
+      "is_theme": false,
+      "item_id": "2d5d1ac726dd4f4dbdf1f2aa8960897c",
+      "layers": [
+        {
+          "layer_id": "0",
+          "title": "Borough",
+          "url": "https://services1.arcgis.com/iKsbAcqgVYmhKSqt/arcgis/rest/services/bbv_WFL1/FeatureServer/0"
+        },
+        {
+          "layer_id": "1",
+          "title": "Wards",
+          "url": "https://services1.arcgis.com/iKsbAcqgVYmhKSqt/arcgis/rest/services/bbv_WFL1/FeatureServer/1"
+        }
+      ],
+      "title": "bbv_WFL1",
+      "type": "featurelayer",
+      "url": "https://services1.arcgis.com/iKsbAcqgVYmhKSqt/arcgis/rest/services/bbv_WFL1/FeatureServer"
+    }
+  ],
+  "webmap": {
+    "item_id": "ae1591690b5f4d11a391586a769364e7"
+  }
+}
